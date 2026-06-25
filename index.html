@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة محمد العتيبي للسفر والسياحة</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.85)), url('1020_ImgID1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 scroll-smooth">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo & Brand Name -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-xl bg-slate-100 p-1 flex items-center justify-center border border-slate-200 shadow-inner overflow-hidden">
+                    <img src="logo.png" alt="شعار المؤسسة" class="w-full h-full object-contain group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-lg text-blue-900 tracking-tight leading-tight">مؤسسة محمد العتيبي</span>
+                    <span class="text-xs font-semibold text-orange-500 tracking-wider mt-0.5">للسفر والسياحة</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#home" class="font-bold text-sm text-blue-900 hover:text-orange-500 transition-colors">الرئيسية</a>
+                <a href="#services" class="font-bold text-sm text-slate-600 hover:text-orange-500 transition-colors">خدماتنا</a>
+                <a href="#about" class="font-bold text-sm text-slate-600 hover:text-orange-500 transition-colors">من نحن</a>
+                <a href="#contact" class="font-bold text-sm text-slate-600 hover:text-orange-500 transition-colors">اتصل بنا</a>
+            </nav>
+
+            <!-- Call to Action Button -->
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/966595451499" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-md shadow-orange-500/20 transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>احجز رحلتك الآن</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-slate-700 hover:text-blue-950 p-2 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </</button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full top-20 left-0 shadow-lg px-4 py-6 transition-all">
+            <nav class="flex flex-col gap-4">
+                <a href="#home" class="mobile-link font-bold text-blue-900 bg-slate-50 px-4 py-3 rounded-xl">الرئيسية</a>
+                <a href="#services" class="mobile-link font-bold text-slate-600 px-4 py-3 rounded-xl hover:bg-slate-50">خدماتنا</a>
+                <a href="#about" class="mobile-link font-bold text-slate-600 px-4 py-3 rounded-xl hover:bg-slate-50">من نحن</a>
+                <a href="#contact" class="mobile-link font-bold text-slate-600 px-4 py-3 rounded-xl hover:bg-slate-50">اتصل بنا</a>
+                <a href="https://wa.me/966595451499" target="_blank" class="bg-orange-500 text-white text-center py-3 rounded-xl font-bold mt-2 shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>تواصل معنا مباشرة</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+</header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-[90vh] flex items-center text-white pt-32 pb-24 md:pt-48 md:pb-40 bg-cover bg-center bg-no-repeat" style="background-image: url('Head.JPEG');">
+        
+        <!-- طبقة خلفية داكنة خفيفة تغطي الصورة بالكامل لزيادة وضوح النص -->
+        <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-[2px] z-0"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center md:text-right relative z-10">
+            <!-- إضافة خلفية مدمجة وشفافة للكلام (Container) لضمان أعلى مستويات الوضوح -->
+            <div class="max-w-3xl flex flex-col gap-6 bg-slate-950/40 p-6 md:p-8 rounded-2xl backdrop-blur-md border border-white/5 inline-flex w-full">
+                
+                <span class="inline-flex self-center md:self-start items-center gap-2 bg-orange-500/20 text-orange-400 border border-orange-500/30 px-4 py-1.5 rounded-full text-xs md:text-sm font-bold">
+                    <i class="fa-solid fa-plane-departure"></i> وجهتك القادمة تبدأ من هنا
+                </span>
+                
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-black text-white leading-tight md:leading-snug standard-text">
+                    اكتشف العالم بأسره <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-l from-orange-400 to-amber-300">بسهولة وأمان راحتيّن</span>
+                </h1>
+                
+                <p class="text-base md:text-xl text-slate-200 font-medium max-w-2xl leading-relaxed">
+                    نقدم في مؤسسة محمد العتيبي خدمات سفر وسياحة متكاملة تلبي تطلعاتك؛ من حجوزات الطيران والفنادق الفاخرة إلى تصميم برامج سياحية استثنائية تناسب شغفك.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 mt-4 justify-center md:justify-start">
+                    <a href="#services" class="bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-orange-500/20 transition-all text-center flex items-center justify-center gap-2 group">
+                        <span>استكشف برامجنا وخدماتنا</span>
+                        <i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#contact" class="bg-white/10 hover:bg-white/20 border border-white/20 px-8 py-4 rounded-xl font-bold backdrop-blur-sm transition-all text-center">
+                        طلب استشارة مجانية
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Simple bottom wave decorator -->
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none z-10"></div>
+    </section>
+        <!-- Simple bottom wave decorator -->
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none"></div>
+    </section>
+
+    <!-- Features Stats Bar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-100 p-6 md:p-8 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+            <div class="flex flex-col items-center gap-2 md:border-l md:border-slate-100 last:border-0 pb-4 sm:pb-0">
+                <div class="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center text-xl mb-1">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg">حجز آمن وضمان كامل</h3>
+                <p class="text-xs text-slate-500 font-medium">نضمن لك الشفافية والموثوقية في كافة الحجوزات</p>
+            </div>
+            <div class="flex flex-col items-center gap-2 md:border-l md:border-slate-100 last:border-0 pb-4 sm:pb-0">
+                <div class="w-12 h-12 rounded-full bg-orange-50 text-orange-500 flex items-center justify-center text-xl mb-1">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg">دعم متواصل 24/7</h3>
+                <p class="text-xs text-slate-500 font-medium">فريقنا معك خطوة بخطوة خلال رحلتك بأكملها</p>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="w-12 h-12 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl mb-1">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 text-lg">أسعار تنافسية حصرية</h3>
+                <p class="text-xs text-slate-500 font-medium">أفضل العروض السعرية على الفنادق والرحلات</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 flex flex-col gap-3">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-wider">ماذا نقدم لعملائنا</span>
+                <h2 class="text-2xl md:text-4xl font-black text-blue-900">خدمات سياحية متكاملة تحت سقف واحد</h2>
+                <div class="w-16 h-1 bg-orange-500 mx-auto rounded-full mt-2"></div>
+                <p class="text-slate-500 text-sm md:text-base mt-2">نصمم لك رحلتك بكافة تفاصيلها بدقة لنوفر لك تجربة لا تُنسى بأعلى معايير الجودة والراحة.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 hover:border-orange-500/30 transition-all transform hover:-translate-y-1 flex flex-col gap-4 group">
+                    <div class="w-14 h-14 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-plane"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-950">حجز تذاكر الطيران</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        نوفر حجوزات مؤكدة وفورية لجميع الخطوط الجوية العالمية والمحلية، مع تقديم أفضل المسارات بأقل الأسعار المتاحة.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 hover:border-orange-500/30 transition-all transform hover:-translate-y-1 flex flex-col gap-4 group">
+                    <div class="w-14 h-14 rounded-xl bg-orange-50 text-orange-500 flex items-center justify-center text-2xl group-hover:bg-orange-500 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-950">الفنادق وأماكن الإقامة</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        خيارات إقامة متنوعة تتراوح من الفنادق الفاخرة ذات الخمس نجوم إلى المنتجعات والشقق الفندقية الملائمة للعائلات بخصومات حصرية.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 hover:border-orange-500/30 transition-all transform hover:-translate-y-1 flex flex-col gap-4 group">
+                    <div class="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-950">البرامج السياحية المتكاملة</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        تصميم جداول سياحية فريدة تشمل الجولات والأنشطة والاستقبال من المطار لتضمن قضاء عطلة مثالية خالية من التعقيد.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:col-span-7 flex flex-col gap-5 text-center md:text-right">
+                    <span class="text-orange-500 font-bold text-xs uppercase tracking-wider">من نحن</span>
+                    <h2 class="text-2xl md:text-4xl font-black text-blue-900 leading-tight">مؤسسة محمد العتيبي .. شغفنا هو تسيير رحلتك بأمان</h2>
+                    <p class="text-slate-600 text-sm md:text-base leading-relaxed mt-2">
+                        نحن مؤسسة وطنية رائدة متخصصة في قطاع السفر والسياحة. نسعى جاهدين لتقديم تجارب سفر استثنائية لعملائنا من خلال باقات وحلول سياحية مبتكرة ومتكاملة. نمتلك شبكة واسعة من الشركاء حول العالم لضمان حصول عملائنا على أعلى مستويات الرفاهية والخدمة بأسعار تنافسية.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                        <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/60 shadow-sm">
+                            <i class="fa-solid fa-circle-check text-orange-500 text-lg mt-0.5"></i>
+                            <div class="flex flex-col text-right">
+                                <h4 class="font-bold text-blue-950 text-sm">الاحترافية والخبرة</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">فريق متخصص يملك دراية تامة بالوجهات السياحية العالمية.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/60 shadow-sm">
+                            <i class="fa-solid fa-circle-check text-orange-500 text-lg mt-0.5"></i>
+                            <div class="flex flex-col text-right">
+                                <h4 class="font-bold text-blue-950 text-sm">مرونة تامة بالتعديل</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">نقدم حلولاً مرنة وتسهيلات مريحة لإجراءات الإلغاء أو التعديل.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Decorative Visual Branding -->
+                <div class="lg:col-span-5 flex justify-center items-center">
+                    <div class="relative w-full max-w-sm aspect-square bg-white rounded-3xl p-8 shadow-xl border border-slate-200 flex items-center justify-center overflow-hidden group">
+                        <!-- Abstract Background Decoration -->
+                        <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-orange-500/5 group-hover:scale-110 transition duration-500"></div>
+                        <div class="absolute -bottom-12 -left-12 w-45 h-45 rounded-full bg-blue-500/5 group-hover:scale-110 transition duration-500"></div>
+                        
+                        <img src="logo.png" alt="شعار مؤسسة محمد العتيبي" class="w-4/5 h-4/5 object-contain relative z-10 drop-shadow-md">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="py-20 bg-blue-950 text-white relative overflow-hidden">
+        <!-- Background light trace elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-900/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Contact info & Bio -->
+                <div class="lg:col-span-6 flex flex-col gap-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white p-1 rounded-lg flex items-center justify-center">
+                            <img src="logo.png" alt="شعار" class="w-full h-full object-contain">
+                        </div>
+                        <h2 class="text-xl font-extrabold tracking-tight">مؤسسة محمد العتيبي للسفر والسياحة</h2>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed max-w-md">
+                        يسعدنا تواصلكم وثقتكم بنا. يسعى مستشارو السفر لدينا لتقديم الدعم الفوري وتوفير أفضل الخيارات المخصصة لتناسب ميزانيتكم ومتطلباتكم.
+                    </p>
+                    
+                    <div class="flex flex-col gap-4 mt-2">
+                        <!-- Email Link -->
+                        <a href="mailto:mohammedalotaibi774@gmail.com" class="flex items-center gap-4 text-slate-300 hover:text-orange-400 transition-colors w-fit group">
+                            <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-lg border border-white/10 group-hover:bg-orange-500 group-hover:text-white transition-all">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="flex flex-col text-right">
+                                <span class="text-xs text-slate-400">البريد الإلكتروني</span>
+                                <span class="text-sm font-semibold dir-ltr">mohammedalotaibi774@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <!-- Phone 1 Link -->
+                        <a href="tel:0595451499" class="flex items-center gap-4 text-slate-300 hover:text-orange-400 transition-colors w-fit group">
+                            <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-lg border border-white/10 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="flex flex-col text-right">
+                                <span class="text-xs text-slate-400">رقم التواصل الأساسي</span>
+                                <span class="text-sm font-bold dir-ltr">0595451499</span>
+                            </div>
+                        </a>
+
+                        <!-- Phone 2 Link -->
+                        <a href="tel:0573673067" class="flex items-center gap-4 text-slate-300 hover:text-orange-400 transition-colors w-fit group">
+                            <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-lg border border-white/10 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="flex flex-col text-right">
+                                <span class="text-xs text-slate-400">رقم التواصل الإضافي</span>
+                                <span class="text-sm font-bold dir-ltr">0573673067</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Instant Action Button Group -->
+                <div class="lg:col-span-6 flex flex-col justify-center gap-6 bg-white/5 border border-white/10 p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-lg font-bold text-white text-center lg:text-right">تواصل معنا الآن وباشر التخطيط لعطلتك</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed text-center lg:text-right -mt-2">
+                        يمكنك بدء دردشة فورية ومباشرة مع فريق المبيعات عبر تطبيق الواتساب أو الاتصال هاتفياً بشكل مباشر لسرعة الإجراء.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                        <a href="https://wa.me/966595451499" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 px-6 rounded-xl font-bold flex items-center justify-center gap-2.5 transition-all shadow-md shadow-emerald-900/30 text-sm">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>واتساب (0595451499)</span>
+                        </a>
+                        <a href="https://wa.me/966573673067" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 px-6 rounded-xl font-bold flex items-center justify-center gap-2.5 transition-all shadow-md shadow-emerald-900/30 text-sm">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>واتساب (0573673067)</span>
+                        </a>
+                    </div>
+                    <div class="w-full flex items-center justify-center gap-3 my-2 text-slate-400 text-xs">
+                        <div class="h-px bg-white/10 flex-grow"></div>
+                        <span>أو الاتصال المباشر</span>
+                        <div class="h-px bg-white/10 flex-grow"></div>
+                    </div>
+                    <a href="tel:0595451499" class="bg-orange-500 hover:bg-orange-600 text-white py-3 px-6 rounded-xl font-bold flex items-center justify-center gap-2.5 transition-all text-sm shadow-md shadow-orange-900/20">
+                        <i class="fa-solid fa-headset text-base"></i>
+                        <span>اتصال هاتفي مباشر</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright bar -->
+            <div class="border-t border-white/10 mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+                <p>جميع الحقوق محفوظة © 2026 لمؤسسة محمد العتيبي للسفر والسياحة.</p>
+                <div class="flex items-center gap-4">
+                    <span>تطوير وإشراف هندسي محترف</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript code for Mobile Menu functionality -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        // Toggle mobile menu visibility
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking any section link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
